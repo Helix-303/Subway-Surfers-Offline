@@ -52,7 +52,7 @@ Run the Femboy Edition locally using Python.
 python oyna.py
 ```
 
-[▶ Play the Python Version](PYTHON_LINK)
+[▶ Play the Python Version](https://dosya.co/nc4obft5y6ft/subwaysurfers.zip.html)
 
 ---
 
@@ -76,7 +76,7 @@ Play the Femboy Edition directly in your browser without installing Python or st
 3. Open it with your preferred browser if prompted.
 4. Start playing!
 
-[▶ Play the HTML Version](HTML_LINK)
+[▶ Play the HTML Version](https://dosya.co/ps8lkiauqkxy/subway_surfers_offline.html.html)
 
 ---
 
@@ -100,7 +100,7 @@ A modified standalone HTML version with the No Coin cheat enabled.
 2. Open it in your browser.
 3. Enjoy the Femboy Edition with No Coin enabled!
 
-[▶ Play the No Coin Version](NO_COIN_LINK)
+[▶ Play the No Coin Version](https://dosya.co/44gi6a50zdhq/subway_surfers_offline_hacked.html.html)
 
 ---
 
